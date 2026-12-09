@@ -31,6 +31,8 @@ Improve:
 
 - ranking-claim limits - An unsupported ranking claim about this site would be, "This website will appear in the top 5 results." Not only is the content of this website generic, the site also contains no rich results, meaning it will likely not be highly ranked.
 
-Document each change and what evidence supports it.
+- I checked the page source, and the metadata was in the document head.
 
-I checked the page source, and the metadata was in the document head.
+## AI Disclosure
+I did not use AI to complete this assignment.
+
