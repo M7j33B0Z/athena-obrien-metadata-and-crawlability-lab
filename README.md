@@ -12,7 +12,7 @@ Use this small site for Module 6 practice if you do not want to use your capston
 
 Improve:
 
-- page title - I changed the page title from "Home" to "Garden Skills Workshop," because that is the H1 of the website.
+- page title - I changed the page title from "Home" to "Garden Skills Day," because that is the H1 of the website.
     Evidence: According to this (https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/title) MDN Article, "In general, a longer, descriptive title performs better than short or generic titles." Garden Skills Workshop is a more specific title than "home," because many websites have a home page.
 
 - meta description - Added a new meta description. Because the first line of the site is, "Join a one-day community workshop on container gardening, accessible paths, desert shade, and seasonal maintenance," I used this structure to craft a description that highlighted the workshop, the information available on the website, and the registration feature.
